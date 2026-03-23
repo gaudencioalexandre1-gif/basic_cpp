@@ -20,7 +20,7 @@ int main()
 
 	Employee *employee = new Employee(name, grossSalary, tax);
 
-	std::cout << "Employee: "<< employee -> getName() << " $ " << employee -> netSalary() << std::endl;
+	std::cout << "Employee: "<< employee -> getName() << " $ " << employee -> netSalary() << "\n"<< std::endl;
 
 	std::cout << "Which percentage to increase salary? ";
 
@@ -28,7 +28,7 @@ int main()
 
 	employee -> increaseSalary(percentage);
 
-	std::cout << "Update data: "<< employee -> getName() << " $ " << employee -> netSalary() << std::endl;
+	std::cout << "Update data: "<< employee -> getName() << " $ " << employee -> netSalary() << "\n"<< std::endl;
 
 	return 0;
 }
